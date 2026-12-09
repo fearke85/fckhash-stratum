@@ -67,7 +67,8 @@ sudo ./install.sh install --panel 0.0.0.0:4456
 
 O `install.sh` coloca o servidor em `/usr/local/bin`, grava
 `/var/lib/fckhash-keryx-stratum/config/stratum.env` e liga um serviço systemd em modo de
-instalação. Um painel aberto para a rede ganha um token; o script mostra qual. Opções úteis:
+instalação. Um painel aberto para a rede ganha um token, gravado nesse arquivo como
+`STRATUM_PANEL_TOKEN`. Opções úteis:
 
 | Opção | O que faz |
 | --- | --- |
