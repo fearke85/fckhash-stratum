@@ -58,7 +58,7 @@ auditorias que a antiga assinou. Ela fica na pasta `escrow` da pasta de dados:
 
 ## Conectar as rigs
 
-As rigs precisam do **FCKHash 1.4.3 ou mais novo**. Em cada rig:
+As rigs precisam do **[FCKHash 1.4.3](https://github.com/fearke85/fckhash-miner/releases/tag/v1.4.3) ou mais novo**. Em cada rig:
 
 | Campo | Valor |
 | --- | --- |

@@ -56,7 +56,7 @@ signed. It is in the `escrow` folder of the data folder:
 
 ## Connecting rigs
 
-Rigs need **FCKHash 1.4.3 or newer**. In each rig:
+Rigs need **[FCKHash 1.4.3](https://github.com/fearke85/fckhash-miner/releases/tag/v1.4.3) or newer**. In each rig:
 
 | Setting | Value |
 | --- | --- |

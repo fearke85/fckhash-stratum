@@ -46,7 +46,7 @@ O que mudou: [CHANGELOG](CHANGELOG.md). Os checksums estão na
 
 - **Um nó Keryx seu**, sincronizado, com a porta RPC (`16110` por padrão) alcançável pelo
   stratum. Na maioria das instalações os dois rodam na mesma máquina.
-- **Rigs com FCKHash 1.4.3 ou mais novo.** Mineradores mais antigos conectam mas são recusados:
+- **Rigs com [FCKHash 1.4.3](https://github.com/fearke85/fckhash-miner/releases/tag/v1.4.3) ou mais novo.** Mineradores mais antigos conectam mas são recusados:
   não conseguem mostrar que respondem às requisições de IA.
 - **Linux** x86_64 com glibc 2.35 ou mais novo (Ubuntu 22.04+, Debian 12+), ou **Windows** 10 / 11
   x64.

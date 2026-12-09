@@ -45,7 +45,7 @@ What changed: [CHANGELOG](CHANGELOG.md). Checksums are on the
 
 - **A Keryx node you run**, synced, with its RPC port (`16110` by default) reachable from the
   stratum. Most setups run both on the same machine.
-- **Rigs on FCKHash 1.4.3 or newer.** Older miners connect but are turned away: they cannot show
+- **Rigs on [FCKHash 1.4.3](https://github.com/fearke85/fckhash-miner/releases/tag/v1.4.3) or newer.** Older miners connect but are turned away: they cannot show
   that they answer AI requests.
 - **Linux** x86_64 with glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+), or **Windows** 10 / 11
   x64.
