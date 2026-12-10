@@ -78,7 +78,7 @@ verificação aparece como falho.
 | Uma rig conecta e desconecta a cada poucos segundos | O minerador é antigo demais ou falhou na verificação em todos os tiers. Atualize para o FCKHash 1.4.3 ou mais novo. A página **Logs** (ou o journal do serviço) diz por que a rig foi derrubada. |
 | O painel diz *waiting for the node link* | O nó não está alcançável no endereço do passo 1, ou ainda não sincronizou. Confira a porta RPC dele (`16110`). |
 | O painel pede um token ou diz *token exigido* | Informe o token do painel (**Configurações**). No .deb do servidor ele está no `stratum.env`. |
-| Rigs de outras máquinas não conectam | Abra as portas `3333` e `4457` no firewall da máquina do stratum. |
+| Rigs de outras máquinas não conectam | Abra as portas `3333` (TCP, e UDP quando uma rig usa QUIC) e `4457` no firewall da máquina do stratum. |
 | Aplicar não reiniciou o servidor | Reinicie: `sudo systemctl restart fckhash-keryx-stratum`, ou feche e abra o app desktop. |
 
 Ainda com problema? Abra uma [issue](https://github.com/fearke85/fckhash-stratum/issues) com a

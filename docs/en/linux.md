@@ -17,8 +17,8 @@ Requirements: x86_64, glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+), and a syn
 ## Server .deb
 
 ```sh
-wget https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.1/fckhash-keryx-stratum_0.1.0-beta.1_amd64.deb
-sudo apt install ./fckhash-keryx-stratum_0.1.0-beta.1_amd64.deb
+wget https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.2/fckhash-keryx-stratum_0.1.0-beta.2_amd64.deb
+sudo apt install ./fckhash-keryx-stratum_0.1.0-beta.2_amd64.deb
 ```
 
 The install creates the `fckhash-keryx-stratum` service user and starts the service in **setup
@@ -56,9 +56,9 @@ before you delete it.
 ## Any distribution (tarball)
 
 ```sh
-wget https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.1/fckhash-keryx-stratum-0.1.0-beta.1-x86_64-unknown-linux-gnu.tar.gz
-tar -xzf fckhash-keryx-stratum-0.1.0-beta.1-x86_64-unknown-linux-gnu.tar.gz
-cd fckhash-keryx-stratum-0.1.0-beta.1-x86_64-unknown-linux-gnu
+wget https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.2/fckhash-keryx-stratum-0.1.0-beta.2-x86_64-unknown-linux-gnu.tar.gz
+tar -xzf fckhash-keryx-stratum-0.1.0-beta.2-x86_64-unknown-linux-gnu.tar.gz
+cd fckhash-keryx-stratum-0.1.0-beta.2-x86_64-unknown-linux-gnu
 sudo ./install.sh install --panel 0.0.0.0:4456
 ```
 
@@ -85,8 +85,8 @@ You can also run it by hand: `./fckhash-keryx-stratum --help`.
 ## Desktop app
 
 ```sh
-wget https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.1/fckhash-stratum-app_0.1.0-beta.1_amd64.deb
-sudo apt install ./fckhash-stratum-app_0.1.0-beta.1_amd64.deb
+wget https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.2/fckhash-stratum-app_0.1.0-beta.2_amd64.deb
+sudo apt install ./fckhash-stratum-app_0.1.0-beta.2_amd64.deb
 ```
 
 Open **FCKHASH STRATUM** from the app menu. The app starts the server on this machine when you

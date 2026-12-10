@@ -18,8 +18,8 @@ sincronizado.
 ## .deb do servidor
 
 ```sh
-wget https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.1/fckhash-keryx-stratum_0.1.0-beta.1_amd64.deb
-sudo apt install ./fckhash-keryx-stratum_0.1.0-beta.1_amd64.deb
+wget https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.2/fckhash-keryx-stratum_0.1.0-beta.2_amd64.deb
+sudo apt install ./fckhash-keryx-stratum_0.1.0-beta.2_amd64.deb
 ```
 
 A instalação cria o usuário de serviço `fckhash-keryx-stratum` e liga o serviço em **modo de
@@ -59,9 +59,9 @@ backup antes de apagá-la.
 ## Qualquer distribuição (tarball)
 
 ```sh
-wget https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.1/fckhash-keryx-stratum-0.1.0-beta.1-x86_64-unknown-linux-gnu.tar.gz
-tar -xzf fckhash-keryx-stratum-0.1.0-beta.1-x86_64-unknown-linux-gnu.tar.gz
-cd fckhash-keryx-stratum-0.1.0-beta.1-x86_64-unknown-linux-gnu
+wget https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.2/fckhash-keryx-stratum-0.1.0-beta.2-x86_64-unknown-linux-gnu.tar.gz
+tar -xzf fckhash-keryx-stratum-0.1.0-beta.2-x86_64-unknown-linux-gnu.tar.gz
+cd fckhash-keryx-stratum-0.1.0-beta.2-x86_64-unknown-linux-gnu
 sudo ./install.sh install --panel 0.0.0.0:4456
 ```
 
@@ -88,8 +88,8 @@ Também dá para rodar à mão: `./fckhash-keryx-stratum --help`.
 ## App desktop
 
 ```sh
-wget https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.1/fckhash-stratum-app_0.1.0-beta.1_amd64.deb
-sudo apt install ./fckhash-stratum-app_0.1.0-beta.1_amd64.deb
+wget https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.2/fckhash-stratum-app_0.1.0-beta.2_amd64.deb
+sudo apt install ./fckhash-stratum-app_0.1.0-beta.2_amd64.deb
 ```
 
 Abra **FCKHASH STRATUM** no menu de aplicativos. O app liga o servidor nesta máquina quando você

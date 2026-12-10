@@ -76,7 +76,7 @@ marked as failed.
 | A rig connects and disconnects every few seconds | The miner is too old or failed the check on every tier. Update it to FCKHash 1.4.3 or newer. The **Logs** page (or the service journal) says why the rig was dropped. |
 | The panel says *waiting for the node link* | The node is not reachable at the address in step 1, or not synced yet. Check its RPC port (`16110`). |
 | The panel asks for a token or says *token required* | Enter the panel token (**Settings**). On the server .deb it is in `stratum.env`. |
-| Rigs on other machines cannot connect | Open ports `3333` and `4457` in the firewall of the stratum machine. |
+| Rigs on other machines cannot connect | Open ports `3333` (TCP, and UDP when a rig uses QUIC) and `4457` in the firewall of the stratum machine. |
 | Apply did not restart the server | Restart it: `sudo systemctl restart fckhash-keryx-stratum`, or close and reopen the desktop app. |
 
 Still stuck? Open an [issue](https://github.com/fearke85/fckhash-stratum/issues) with the version,

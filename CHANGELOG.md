@@ -2,7 +2,15 @@
 
 What changed in each version of FCKHASH STRATUM, newest first.
 
-## 0.1.0-beta.1 (2026-12-09)
+## 0.1.0-beta.2 (2026-12-10)
+
+- **QUIC on the rig port.** The server also listens for QUIC on the same address and port as TCP
+  (UDP). Rigs that do not speak QUIC keep using `stratum+tcp`. `--no-quic` turns that listener off.
+- **Tier declaration over QUIC.** A rig that sends its tiers before the authorization reply is
+  still recorded, so the benchmark can start on that same connection.
+- When a rig uses QUIC, open UDP `3333` in the firewall as well as TCP.
+
+## 0.1.0-beta.1 (2026-12-10)
 
 First test pre-release.
 
