@@ -6,12 +6,12 @@ Um servidor stratum privado para Keryx. Você roda na sua própria máquina, jun
 e aponta as suas próprias rigs para ele. Não é uma pool: há um dono, um endereço de pagamento, e
 todo bloco vai para ele.
 
-[![release](https://img.shields.io/badge/release-0.1.0-beta.2-c2410c)](https://github.com/fearke85/fckhash-stratum/releases/tag/v0.1.0-beta.2)
+[![release](https://img.shields.io/badge/release-0.1.0-beta.3-c2410c)](https://github.com/fearke85/fckhash-stratum/releases/tag/v0.1.0-beta.3)
 ![Linux](https://img.shields.io/badge/Linux-glibc%202.35%2B-3a9a3a)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-3a9a3a)
 
 > [!WARNING]
-> **0.1.0-beta.2 é uma pre-release de teste.** Rode primeiro ao lado do que você já usa, com poucas
+> **0.1.0-beta.3 é uma pre-release de teste.** Rode primeiro ao lado do que você já usa, com poucas
 > rigs, e mantenha um backup da sua chave de escrow. Relate problemas em
 > [Issues](https://github.com/fearke85/fckhash-stratum/issues).
 
@@ -30,17 +30,17 @@ todo bloco vai para ele.
   requisições de inferência e auditorias, escrow e lotes de resgate, logs e uma instalação passo a
   passo.
 
-## Download: 0.1.0-beta.2 (2026-12-10)
+## Download: 0.1.0-beta.3 (2026-12-13)
 
 | Plataforma | Arquivo | O que é | Guia |
 | --- | --- | --- | --- |
-| Servidor Linux | [fckhash-keryx-stratum_0.1.0-beta.2_amd64.deb](https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.2/fckhash-keryx-stratum_0.1.0-beta.2_amd64.deb) | serviço systemd, painel no navegador | [Linux](docs/pt-BR/linux.md) |
-| Servidor Linux | [fckhash-keryx-stratum-0.1.0-beta.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.2/fckhash-keryx-stratum-0.1.0-beta.2-x86_64-unknown-linux-gnu.tar.gz) | o servidor e o script de instalação, qualquer distribuição | [Linux](docs/pt-BR/linux.md#qualquer-distribuição-tarball) |
-| Linux desktop | [fckhash-stratum-app_0.1.0-beta.2_amd64.deb](https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.2/fckhash-stratum-app_0.1.0-beta.2_amd64.deb) | o painel como app, com o servidor dentro | [Linux](docs/pt-BR/linux.md#app-desktop) |
-| Windows | [fckhash-stratum-app_0.1.0-beta.2_x64-setup.exe](https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.2/fckhash-stratum-app_0.1.0-beta.2_x64-setup.exe) | o painel como app, com o servidor dentro | [Windows](docs/pt-BR/windows.md) |
+| Servidor Linux | [fckhash-keryx-stratum_0.1.0-beta.3_amd64.deb](https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.3/fckhash-keryx-stratum_0.1.0-beta.3_amd64.deb) | serviço systemd, painel no navegador | [Linux](docs/pt-BR/linux.md) |
+| Servidor Linux | [fckhash-keryx-stratum-0.1.0-beta.3-x86_64-unknown-linux-gnu.tar.gz](https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.3/fckhash-keryx-stratum-0.1.0-beta.3-x86_64-unknown-linux-gnu.tar.gz) | o servidor e o script de instalação, qualquer distribuição | [Linux](docs/pt-BR/linux.md#qualquer-distribuição-tarball) |
+| Linux desktop | [fckhash-stratum-app_0.1.0-beta.3_amd64.deb](https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.3/fckhash-stratum-app_0.1.0-beta.3_amd64.deb) | o painel como app, com o servidor dentro | [Linux](docs/pt-BR/linux.md#app-desktop) |
+| Windows | [fckhash-stratum-app_0.1.0-beta.3_x64-setup.exe](https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.3/fckhash-stratum-app_0.1.0-beta.3_x64-setup.exe) | o painel como app, com o servidor dentro | [Windows](docs/pt-BR/windows.md) |
 
 O que mudou: [CHANGELOG](CHANGELOG.md). Os checksums estão na
-[página da release](https://github.com/fearke85/fckhash-stratum/releases/tag/v0.1.0-beta.2).
+[página da release](https://github.com/fearke85/fckhash-stratum/releases/tag/v0.1.0-beta.3).
 
 ## Requisitos
 

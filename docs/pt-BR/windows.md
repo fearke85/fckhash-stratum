@@ -7,7 +7,7 @@ Windows 10 ou 11, x64. O instalador coloca o app **FCKHASH STRATUM**, com o serv
 ## Instalar
 
 1. Baixe
-   [fckhash-stratum-app_0.1.0-beta.2_x64-setup.exe](https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.2/fckhash-stratum-app_0.1.0-beta.2_x64-setup.exe).
+   [fckhash-stratum-app_0.1.0-beta.3_x64-setup.exe](https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.3/fckhash-stratum-app_0.1.0-beta.3_x64-setup.exe).
 2. Execute. O Windows pode mostrar **O Windows protegeu o computador**, porque esta versão de teste
    não é assinada: clique em **Mais informações** e depois em **Executar assim mesmo**.
 3. O instalador é para o seu usuário e não pede administrador. Ele instala o runtime WebView2

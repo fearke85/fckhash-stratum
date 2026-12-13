@@ -7,7 +7,7 @@ Windows 10 or 11, x64. The installer puts in the **FCKHASH STRATUM** app, with t
 ## Install
 
 1. Download
-   [fckhash-stratum-app_0.1.0-beta.2_x64-setup.exe](https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.2/fckhash-stratum-app_0.1.0-beta.2_x64-setup.exe).
+   [fckhash-stratum-app_0.1.0-beta.3_x64-setup.exe](https://github.com/fearke85/fckhash-stratum/releases/download/v0.1.0-beta.3/fckhash-stratum-app_0.1.0-beta.3_x64-setup.exe).
 2. Run it. Windows may show **Windows protected your PC**, since this test build is not signed:
    click **More info**, then **Run anyway**.
 3. The installer is for your user and needs no administrator rights. It installs the WebView2

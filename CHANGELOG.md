@@ -2,6 +2,21 @@
 
 What changed in each version of FCKHASH STRATUM, newest first.
 
+## 0.1.0-beta.3 (2026-12-13)
+
+- **Fixed: a rig on QUIC that dropped stayed listed as online.** When a QUIC connection ended on
+  its own (network drop, the miner restarting), the server kept the rig online and could keep asking
+  it for work. It now leaves the list as soon as its connection ends.
+- **Fixed: `sqlite: disk I/O error` on the Escrow page, or the server stopping at start.** It
+  happened on servers run by systemd once many escrow outputs were waiting to be claimed. The
+  service unit of the .deb and of the install script now gives the server its own private
+  temporary folder.
+- **Warning when the disk is nearly full.** The server logs a warning at start, and once an hour,
+  when less than 2 GiB is free where its data lives. A full disk makes the database fail with
+  the same `disk I/O error`.
+- Database errors now say which one it was (a short code after the message), so a report can be
+  diagnosed from the log alone.
+
 ## 0.1.0-beta.2 (2026-12-10)
 
 - **QUIC on the rig port.** The server also listens for QUIC on the same address and port as TCP
@@ -10,7 +25,7 @@ What changed in each version of FCKHASH STRATUM, newest first.
   still recorded, so the benchmark can start on that same connection.
 - When a rig uses QUIC, open UDP `3333` in the firewall as well as TCP.
 
-## 0.1.0-beta.1 (2026-12-10)
+## 0.1.0-beta.1 (2026-12-09)
 
 First test pre-release.
 
