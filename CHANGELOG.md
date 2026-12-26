@@ -2,6 +2,26 @@
 
 What changed in each version of FCKHASH STRATUM, newest first.
 
+## 0.1.0-beta.4 (2026-12-26)
+
+- **Required for the First Contact hard fork (H19)**, active since 2026-12-26 13:51 UTC. Earlier versions do
+  not work after it.
+- **Update the server and every rig together.** Rigs need
+  [FCKHash 1.6.3](https://github.com/fearke85/fckhash-miner/releases/tag/v1.6.3) or newer: 1.6.2 connects to
+  this server but never starts mining.
+- **Your node must be keryx-node 1.7.0 or newer.**
+- **AI requests on the new rules:** the server asks a rig for an answer only when the network picked your
+  address, and requests with long prompts are answered.
+- **All nine tiers of the fork are recognised.** Mining and AI answers were tested on tiers 0 and 2; tiers 1 and
+  3 to 8 have not run on a card with this server yet.
+- **Fixed: a proof or an answer lost in a short chain reorganisation.** An audit drawn again was answered with
+  the earlier proof, which the network refuses and charges to your escrow. An answer that was ready and
+  picked again could be left unsent.
+- **Known limits:** the panel does not show the strikes counted since the fork, so an empty list does not mean there
+  are none. An audit of a very long prompt can only be answered by the rig that answered the request, so keep
+  that rig running. An audit left over from before the fork on the old tiers 5 and 6 may go to the wrong rig: those
+  tiers changed number.
+
 ## 0.1.0-beta.3 (2026-12-13)
 
 - **Fixed: a rig on QUIC that dropped stayed listed as online.** When a QUIC connection ended on
